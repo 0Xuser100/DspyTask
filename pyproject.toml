@@ -1,0 +1,17 @@
+[project]
+name = "dspytask"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.3.1",
+    "dspy-ai>=2.4.0,<3.0.0",
+    "langchain-core>=1.1.0",
+    "langgraph>=1.0.4",
+    "numpy>=2.3.5",
+    "openai>=1.51.0,<2.0.0",
+    "pandas==2.2.3",
+    "pydantic>=2.12.5",
+    "rank-bm25>=0.2.2",
+    "rich>=14.2.0",
+    "scikit-learn>=1.7.2",
+]

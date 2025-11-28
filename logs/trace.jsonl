@@ -1,0 +1,170 @@
+{"node": "route", "id": "rag_policy_beverages_return_days", "route": "rag"}
+{"node": "retrieve", "id": "rag_policy_beverages_return_days", "hits": ["product_policy::chunk0", "marketing_calendar::chunk0", "catalog::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "rag_policy_beverages_return_days", "plan": "policy", "dates": null}
+{"node": "synth", "id": "rag_policy_beverages_return_days"}
+{"node": "route", "id": "hybrid_top_category_qty_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_top_category_qty_summer_1997", "hits": ["marketing_calendar::chunk0", "kpi_definitions::chunk0", "catalog::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "hybrid_top_category_qty_summer_1997", "plan": "top_category_qty", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_top_category_qty_summer_1997", "metric": "top_category_qty"}
+{"node": "execute", "id": "hybrid_top_category_qty_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_top_category_qty_summer_1997"}
+{"node": "route", "id": "hybrid_aov_winter_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_aov_winter_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_aov_winter_1997", "plan": "aov", "dates": ["1997-12-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_aov_winter_1997", "metric": "aov"}
+{"node": "execute", "id": "hybrid_aov_winter_1997", "error": null}
+{"node": "synth", "id": "hybrid_aov_winter_1997"}
+{"node": "route", "id": "sql_top3_products_by_revenue_alltime", "route": "rag"}
+{"node": "retrieve", "id": "sql_top3_products_by_revenue_alltime", "hits": ["kpi_definitions::chunk0", "catalog::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "sql_top3_products_by_revenue_alltime", "plan": "top_products_revenue", "dates": null}
+{"node": "sql_gen", "id": "sql_top3_products_by_revenue_alltime", "metric": "top_products_revenue"}
+{"node": "execute", "id": "sql_top3_products_by_revenue_alltime", "error": null}
+{"node": "synth", "id": "sql_top3_products_by_revenue_alltime"}
+{"node": "route", "id": "hybrid_revenue_beverages_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_revenue_beverages_summer_1997", "hits": ["marketing_calendar::chunk0", "catalog::chunk0", "product_policy::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "hybrid_revenue_beverages_summer_1997", "plan": "category_revenue", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_revenue_beverages_summer_1997", "metric": "category_revenue"}
+{"node": "execute", "id": "hybrid_revenue_beverages_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_revenue_beverages_summer_1997"}
+{"node": "route", "id": "hybrid_best_customer_margin_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_best_customer_margin_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_best_customer_margin_1997", "plan": "gross_margin", "dates": ["1997-01-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_best_customer_margin_1997", "metric": "gross_margin"}
+{"node": "execute", "id": "hybrid_best_customer_margin_1997", "error": null}
+{"node": "synth", "id": "hybrid_best_customer_margin_1997"}
+{"node": "route", "id": "rag_policy_beverages_return_days", "route": "rag"}
+{"node": "retrieve", "id": "rag_policy_beverages_return_days", "hits": ["product_policy::chunk0", "marketing_calendar::chunk0", "catalog::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "rag_policy_beverages_return_days", "plan": "policy", "dates": null}
+{"node": "synth", "id": "rag_policy_beverages_return_days"}
+{"node": "route", "id": "hybrid_top_category_qty_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_top_category_qty_summer_1997", "hits": ["marketing_calendar::chunk0", "kpi_definitions::chunk0", "catalog::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "hybrid_top_category_qty_summer_1997", "plan": "top_category_qty", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_top_category_qty_summer_1997", "metric": "top_category_qty"}
+{"node": "execute", "id": "hybrid_top_category_qty_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_top_category_qty_summer_1997"}
+{"node": "route", "id": "hybrid_aov_winter_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_aov_winter_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_aov_winter_1997", "plan": "aov", "dates": ["1997-12-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_aov_winter_1997", "metric": "aov"}
+{"node": "execute", "id": "hybrid_aov_winter_1997", "error": null}
+{"node": "synth", "id": "hybrid_aov_winter_1997"}
+{"node": "route", "id": "sql_top3_products_by_revenue_alltime", "route": "rag"}
+{"node": "retrieve", "id": "sql_top3_products_by_revenue_alltime", "hits": ["kpi_definitions::chunk0", "catalog::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "sql_top3_products_by_revenue_alltime", "plan": "top_products_revenue", "dates": null}
+{"node": "sql_gen", "id": "sql_top3_products_by_revenue_alltime", "metric": "top_products_revenue"}
+{"node": "execute", "id": "sql_top3_products_by_revenue_alltime", "error": null}
+{"node": "synth", "id": "sql_top3_products_by_revenue_alltime"}
+{"node": "route", "id": "hybrid_revenue_beverages_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_revenue_beverages_summer_1997", "hits": ["marketing_calendar::chunk0", "catalog::chunk0", "product_policy::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "hybrid_revenue_beverages_summer_1997", "plan": "category_revenue", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_revenue_beverages_summer_1997", "metric": "category_revenue"}
+{"node": "execute", "id": "hybrid_revenue_beverages_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_revenue_beverages_summer_1997"}
+{"node": "route", "id": "hybrid_best_customer_margin_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_best_customer_margin_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_best_customer_margin_1997", "plan": "gross_margin", "dates": ["1997-01-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_best_customer_margin_1997", "metric": "gross_margin"}
+{"node": "execute", "id": "hybrid_best_customer_margin_1997", "error": null}
+{"node": "synth", "id": "hybrid_best_customer_margin_1997"}
+{"node": "route", "id": "rag_policy_beverages_return_days", "route": "rag"}
+{"node": "retrieve", "id": "rag_policy_beverages_return_days", "hits": ["product_policy::chunk0", "marketing_calendar::chunk0", "catalog::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "rag_policy_beverages_return_days", "plan": "policy", "dates": null}
+{"node": "synth", "id": "rag_policy_beverages_return_days"}
+{"node": "route", "id": "hybrid_top_category_qty_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_top_category_qty_summer_1997", "hits": ["marketing_calendar::chunk0", "kpi_definitions::chunk0", "catalog::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "hybrid_top_category_qty_summer_1997", "plan": "top_category_qty", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_top_category_qty_summer_1997", "metric": "top_category_qty"}
+{"node": "execute", "id": "hybrid_top_category_qty_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_top_category_qty_summer_1997"}
+{"node": "route", "id": "hybrid_aov_winter_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_aov_winter_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_aov_winter_1997", "plan": "aov", "dates": ["1997-12-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_aov_winter_1997", "metric": "aov"}
+{"node": "execute", "id": "hybrid_aov_winter_1997", "error": null}
+{"node": "synth", "id": "hybrid_aov_winter_1997"}
+{"node": "route", "id": "sql_top3_products_by_revenue_alltime", "route": "rag"}
+{"node": "retrieve", "id": "sql_top3_products_by_revenue_alltime", "hits": ["kpi_definitions::chunk0", "catalog::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "sql_top3_products_by_revenue_alltime", "plan": "top_products_revenue", "dates": null}
+{"node": "sql_gen", "id": "sql_top3_products_by_revenue_alltime", "metric": "top_products_revenue"}
+{"node": "execute", "id": "sql_top3_products_by_revenue_alltime", "error": null}
+{"node": "synth", "id": "sql_top3_products_by_revenue_alltime"}
+{"node": "route", "id": "hybrid_revenue_beverages_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_revenue_beverages_summer_1997", "hits": ["marketing_calendar::chunk0", "catalog::chunk0", "product_policy::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "hybrid_revenue_beverages_summer_1997", "plan": "category_revenue", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_revenue_beverages_summer_1997", "metric": "category_revenue"}
+{"node": "execute", "id": "hybrid_revenue_beverages_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_revenue_beverages_summer_1997"}
+{"node": "route", "id": "hybrid_best_customer_margin_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_best_customer_margin_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_best_customer_margin_1997", "plan": "gross_margin", "dates": ["1997-01-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_best_customer_margin_1997", "metric": "gross_margin"}
+{"node": "execute", "id": "hybrid_best_customer_margin_1997", "error": null}
+{"node": "synth", "id": "hybrid_best_customer_margin_1997"}
+{"node": "route", "id": "rag_policy_beverages_return_days", "route": "rag"}
+{"node": "retrieve", "id": "rag_policy_beverages_return_days", "hits": ["product_policy::chunk0", "marketing_calendar::chunk0", "catalog::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "rag_policy_beverages_return_days", "plan": "policy", "dates": null}
+{"node": "synth", "id": "rag_policy_beverages_return_days"}
+{"node": "route", "id": "hybrid_top_category_qty_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_top_category_qty_summer_1997", "hits": ["marketing_calendar::chunk0", "kpi_definitions::chunk0", "catalog::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "hybrid_top_category_qty_summer_1997", "plan": "top_category_qty", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_top_category_qty_summer_1997", "metric": "top_category_qty"}
+{"node": "execute", "id": "hybrid_top_category_qty_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_top_category_qty_summer_1997"}
+{"node": "route", "id": "hybrid_aov_winter_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_aov_winter_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_aov_winter_1997", "plan": "aov", "dates": ["1997-12-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_aov_winter_1997", "metric": "aov"}
+{"node": "execute", "id": "hybrid_aov_winter_1997", "error": null}
+{"node": "synth", "id": "hybrid_aov_winter_1997"}
+{"node": "route", "id": "sql_top3_products_by_revenue_alltime", "route": "rag"}
+{"node": "retrieve", "id": "sql_top3_products_by_revenue_alltime", "hits": ["kpi_definitions::chunk0", "catalog::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "sql_top3_products_by_revenue_alltime", "plan": "top_products_revenue", "dates": null}
+{"node": "sql_gen", "id": "sql_top3_products_by_revenue_alltime", "metric": "top_products_revenue"}
+{"node": "execute", "id": "sql_top3_products_by_revenue_alltime", "error": null}
+{"node": "synth", "id": "sql_top3_products_by_revenue_alltime"}
+{"node": "route", "id": "hybrid_revenue_beverages_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_revenue_beverages_summer_1997", "hits": ["marketing_calendar::chunk0", "catalog::chunk0", "product_policy::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "hybrid_revenue_beverages_summer_1997", "plan": "category_revenue", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_revenue_beverages_summer_1997", "metric": "category_revenue"}
+{"node": "execute", "id": "hybrid_revenue_beverages_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_revenue_beverages_summer_1997"}
+{"node": "route", "id": "hybrid_best_customer_margin_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_best_customer_margin_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_best_customer_margin_1997", "plan": "gross_margin", "dates": ["1997-01-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_best_customer_margin_1997", "metric": "gross_margin"}
+{"node": "execute", "id": "hybrid_best_customer_margin_1997", "error": null}
+{"node": "synth", "id": "hybrid_best_customer_margin_1997"}
+{"node": "route", "id": "rag_policy_beverages_return_days", "route": "rag"}
+{"node": "retrieve", "id": "rag_policy_beverages_return_days", "hits": ["product_policy::chunk0", "marketing_calendar::chunk0", "catalog::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "rag_policy_beverages_return_days", "plan": "policy", "dates": null}
+{"node": "synth", "id": "rag_policy_beverages_return_days"}
+{"node": "route", "id": "hybrid_top_category_qty_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_top_category_qty_summer_1997", "hits": ["marketing_calendar::chunk0", "kpi_definitions::chunk0", "catalog::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "hybrid_top_category_qty_summer_1997", "plan": "top_category_qty", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_top_category_qty_summer_1997", "metric": "top_category_qty"}
+{"node": "execute", "id": "hybrid_top_category_qty_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_top_category_qty_summer_1997"}
+{"node": "route", "id": "hybrid_aov_winter_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_aov_winter_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_aov_winter_1997", "plan": "aov", "dates": ["1997-12-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_aov_winter_1997", "metric": "aov"}
+{"node": "execute", "id": "hybrid_aov_winter_1997", "error": null}
+{"node": "synth", "id": "hybrid_aov_winter_1997"}
+{"node": "route", "id": "sql_top3_products_by_revenue_alltime", "route": "rag"}
+{"node": "retrieve", "id": "sql_top3_products_by_revenue_alltime", "hits": ["kpi_definitions::chunk0", "catalog::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0"]}
+{"node": "plan", "id": "sql_top3_products_by_revenue_alltime", "plan": "top_products_revenue", "dates": null}
+{"node": "sql_gen", "id": "sql_top3_products_by_revenue_alltime", "metric": "top_products_revenue"}
+{"node": "execute", "id": "sql_top3_products_by_revenue_alltime", "error": null}
+{"node": "synth", "id": "sql_top3_products_by_revenue_alltime"}
+{"node": "route", "id": "hybrid_revenue_beverages_summer_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_revenue_beverages_summer_1997", "hits": ["marketing_calendar::chunk0", "catalog::chunk0", "product_policy::chunk0", "kpi_definitions::chunk0"]}
+{"node": "plan", "id": "hybrid_revenue_beverages_summer_1997", "plan": "category_revenue", "dates": ["1997-06-01", "1997-06-30"]}
+{"node": "sql_gen", "id": "hybrid_revenue_beverages_summer_1997", "metric": "category_revenue"}
+{"node": "execute", "id": "hybrid_revenue_beverages_summer_1997", "error": null}
+{"node": "synth", "id": "hybrid_revenue_beverages_summer_1997"}
+{"node": "route", "id": "hybrid_best_customer_margin_1997", "route": "rag"}
+{"node": "retrieve", "id": "hybrid_best_customer_margin_1997", "hits": ["kpi_definitions::chunk0", "marketing_calendar::chunk0", "product_policy::chunk0", "catalog::chunk0"]}
+{"node": "plan", "id": "hybrid_best_customer_margin_1997", "plan": "gross_margin", "dates": ["1997-01-01", "1997-12-31"]}
+{"node": "sql_gen", "id": "hybrid_best_customer_margin_1997", "metric": "gross_margin"}
+{"node": "execute", "id": "hybrid_best_customer_margin_1997", "error": null}
+{"node": "synth", "id": "hybrid_best_customer_margin_1997"}
